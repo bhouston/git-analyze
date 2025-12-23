@@ -1,0 +1,31 @@
+{
+  "name": "git-asset-analyze",
+  "version": "1.0.0",
+  "description": "Analyze git repository storage for binary assets",
+  "type": "module",
+  "main": "./src/index.ts",
+  "bin": {
+    "git-asset-analyze": "./src/index.ts"
+  },
+  "scripts": {
+    "analyze": "node src/index.ts"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "dependencies": {
+    "nodegit": "^0.28.0-alpha.11",
+    "p-limit": "^7.2.0",
+    "yargs": "^17.7.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/nodegit": "^0.28.9",
+    "@types/yargs": "^17.0.35",
+    "typescript": "^5.3.0"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ]
+}
