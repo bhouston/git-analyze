@@ -2,18 +2,10 @@
 
 This tool analyzes a git repository to determine how much storage space is used by binary assets (images, 3D models, fonts, etc.) versus non-asset content, and distinguishes between assets that are currently in the main branch versus historical assets that are no longer present.
 
-## Installation
-
-### Via npx (recommended)
-
-```bash
-npx git-asset-analyze [options]
-```
-
 ### Local Installation
 
 ```bash
-git clone <repository>
+git clone git@github.com/bhouston/git-analyze.git
 cd git-analyze
 npm install
 ```
@@ -25,9 +17,9 @@ npm install
 Analyze a directory (must be a git repository):
 
 ```bash
-npm git-asset-analyze --repo ../three.js
+npx git-analyze --repo ../three.js
 # or short form
-npx git-asset-analyze -r /path/to/repo
+npx git-analyze -r /path/to/repo
 ```
 
 ### Options
@@ -43,22 +35,7 @@ npx git-asset-analyze -r /path/to/repo
 
 ```bash
 # Analyze specific repository
-npx git-asset-analyze --repo ~/projects/my-repo
-
-# Analyze a specific branch
-npx git-asset-analyze --branch develop
-
-# Limit commits for faster testing
-npx git-asset-analyze --max-commits 100
-
-# Custom output directory
-npx git-asset-analyze --output ./results
-
-# Combine options
-npx git-asset-analyze --repo . --branch main --max-commits 500
-
-# Use custom parallelism
-npx git-asset-analyze --parallel 8
+npx git-analyze --repo ~/projects/my-repo
 ```
 
 ## Output
